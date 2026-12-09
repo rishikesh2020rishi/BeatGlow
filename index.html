@@ -1,0 +1,2457 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080F29">
+    <meta name="description"
+        content="BeatGlow 6.0. Music-powered magical worlds for children.">
+    <meta name="author" content="Rishikesh I">
+    <meta name="application-name" content="BeatGlow">
+
+    <title>BeatGlow 6.0</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- MAGICAL BACKGROUND -->
+
+    <div class="magic-background" aria-hidden="true">
+        <span class="floating-star">✦</span>
+        <span class="floating-star">★</span>
+        <span class="floating-star">✧</span>
+
+        <span class="floating-note">♫</span>
+        <span class="floating-note">♪</span>
+
+        <span class="floating-cloud">☁</span>
+        <span class="floating-cloud">☁</span>
+    </div>
+
+    <!-- PERMANENT DYNAMIC ISLAND -->
+
+    <header class="navbar dynamic-island"
+        id="dynamicIsland">
+
+        <div class="island-top">
+
+            <a href="#home" class="logo">
+                Beat<span>Glow</span>
+            </a>
+
+            <div class="island-music-status"
+                id="islandMusicStatus">
+
+                <div class="island-wave"
+                    aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <span id="islandSongName">
+                    Ready to Play
+                </span>
+
+            </div>
+
+            <span class="version">V6.0</span>
+
+            <button type="button"
+                id="islandToggle"
+                class="island-toggle"
+                aria-label="Expand or collapse navigation"
+                aria-controls="islandContent"
+                aria-expanded="true">
+
+                <span id="islandArrow">⌃</span>
+
+            </button>
+
+        </div>
+
+        <div class="island-content"
+            id="islandContent">
+
+            <nav class="island-nav"
+                aria-label="Main navigation">
+
+                <a href="#home"
+                    class="island-link active"
+                    aria-current="location">
+
+                    <span class="nav-icon">⌂</span>
+                    <span>Home</span>
+                </a>
+
+                <a href="#modes"
+                    class="island-link">
+
+                    <span class="nav-icon">🌍</span>
+                    <span>Worlds</span>
+                </a>
+
+                <a href="#learning"
+                    class="island-link">
+
+                    <span class="nav-icon">📚</span>
+                    <span>Learn</span>
+                </a>
+
+                <a href="#playlist"
+                    class="island-link">
+
+                    <span class="nav-icon">♫</span>
+                    <span>Playlist</span>
+                </a>
+
+                <a href="#about"
+                    class="island-link">
+
+                    <span class="nav-icon">ⓘ</span>
+                    <span>About</span>
+                </a>
+
+            </nav>
+
+            <button type="button"
+                id="parentSettingsBtn"
+                class="parent-button island-parent"
+                aria-haspopup="dialog">
+
+                🛡 Parent Settings
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN WEBSITE -->
+
+    <main id="home">
+
+        <!-- ICS BRANDED HERO SECTION -->
+
+        <section class="hero branded-hero">
+
+            <div class="hero-decoration"
+                aria-hidden="true">
+
+                <span>🌈</span>
+                <span>⭐</span>
+                <span>🎵</span>
+                <span>🪐</span>
+
+            </div>
+
+            <div class="hero-neon-decoration"
+                aria-hidden="true">
+
+                <span class="hero-neon-star star-one">
+                    ★
+                </span>
+
+                <span class="hero-neon-star star-two">
+                    ✦
+                </span>
+
+                <span class="hero-neon-note note-one">
+                    ♫
+                </span>
+
+                <span class="hero-neon-note note-two">
+                    ♪
+                </span>
+
+                <span class="hero-neon-cloud cloud-one">
+                    ☁
+                </span>
+
+                <span class="hero-neon-cloud cloud-two">
+                    ☁
+                </span>
+
+            </div>
+
+            <div class="hero-brand-content">
+
+                <span class="hero-badge">
+                    ✦ MUSIC · DANCE · IMAGINATION ✦
+                </span>
+
+                <!-- BEATGLOW TITLE -->
+
+                <div class="hero-title-row">
+
+                    <div class="brand-waveform waveform-left"
+                        aria-hidden="true">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                    <div class="hero-title-wrapper">
+
+                        <span class="brand-shooting-star"
+                            aria-hidden="true">
+                            ★
+                        </span>
+
+                        <h1 class="hero-brand-title">
+                            BeatGlow <span>6.0</span>
+                        </h1>
+
+                    </div>
+
+                    <div class="brand-waveform waveform-right"
+                        aria-hidden="true">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                </div>
+
+                <!-- WEBSITE MOTTO -->
+
+                <h2 class="hero-tagline">
+                    Little Minds. Magical Worlds.
+                </h2>
+
+                <p class="hero-subtitle">
+                    Play. Imagine. Learn. Smile.
+                </p>
+
+                <p class="hero-description">
+                    One Song. Five Magical Worlds.
+                    Endless Smiles.
+                </p>
+
+                <div class="hero-golden-line"
+                    aria-hidden="true">
+                </div>
+
+                <!-- MAIN ACTION BUTTONS -->
+
+                <div class="hero-actions">
+
+                    <a href="#dropZone"
+                        class="primary-button hero-start-button">
+                        ▶ Start the Magic
+                    </a>
+
+                    <a href="#learning"
+                        class="secondary-button hero-learn-button">
+                        📚 Explore Learning
+                    </a>
+
+                </div>
+
+                <!-- WEBSITE FEATURES -->
+
+                <div class="hero-features branded-features">
+
+                    <div class="hero-feature-item">
+
+                        <span class="hero-feature-icon">
+                            🎵
+                        </span>
+
+                        <strong>25 Graphics</strong>
+                        <small>Modes</small>
+
+                    </div>
+
+                    <div class="hero-feature-item">
+
+                        <span class="hero-feature-icon">
+                            🌍
+                        </span>
+
+                        <strong>5 Magical</strong>
+                        <small>Worlds</small>
+
+                    </div>
+
+                    <div class="hero-feature-item">
+
+                        <span class="hero-feature-icon">
+                            🎓
+                        </span>
+
+                        <strong>Interactive</strong>
+                        <small>Learning</small>
+
+                    </div>
+
+                    <div class="hero-feature-item">
+
+                        <span class="hero-feature-icon">
+                            💃
+                        </span>
+
+                        <strong>Music-Reactive</strong>
+                        <small>Dancing</small>
+
+                    </div>
+
+                    <div class="hero-feature-item">
+
+                        <span class="hero-feature-icon">
+                            🛡
+                        </span>
+
+                        <strong>Parent</strong>
+                        <small>Controls</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- DECORATIVE NEON WAVES -->
+
+            <div class="hero-neon-waves"
+                aria-hidden="true">
+
+                <span class="neon-wave wave-one"></span>
+                <span class="neon-wave wave-two"></span>
+                <span class="neon-wave wave-three"></span>
+
+            </div>
+
+        </section>
+
+        <!-- SESSION TIMER -->
+
+        <section class="session-status"
+            id="sessionStatus" hidden>
+
+            <div>
+
+                <span>⏳</span>
+
+                <strong>
+                    Session Time Remaining
+                </strong>
+
+            </div>
+
+            <span id="sessionTimeRemaining">
+                00:00
+            </span>
+
+        </section>
+
+        <!-- MUSIC UPLOAD -->
+
+        <section class="panel upload"
+            id="dropZone">
+
+            <div class="upload-icon">
+                🎵
+            </div>
+
+            <h2>
+                Play Their Favourite Songs
+            </h2>
+
+            <p>
+                Choose a song and watch magical worlds
+                come alive with music.
+            </p>
+
+            <input type="file"
+                id="audioFile"
+                accept="audio/*,.mp3,.wav,.ogg,.m4a,.aac,.flac"
+                multiple hidden>
+
+            <label for="audioFile"
+                class="primary-button">
+                ＋ Add Music
+            </label>
+
+            <p class="upload-hint">
+                Select multiple songs or drag and drop
+                them here.
+            </p>
+
+            <span class="file-types">
+                MP3 · WAV · OGG · M4A · AAC · FLAC
+            </span>
+
+        </section>
+
+        <!-- MUSIC VISUALIZER -->
+
+        <section class="panel visualizer-section"
+            id="visualizerSection">
+
+            <div class="section-header">
+
+                <div>
+
+                    <span class="section-badge">
+                        MUSIC REACTIVE ENGINE
+                    </span>
+
+                    <h2>
+                        Magical Music World
+                    </h2>
+
+                    <p id="currentMode">
+                        Fruit Dance World
+                    </p>
+
+                </div>
+
+                <!-- GRAPHICS QUALITY -->
+
+                <div class="graphics-controls">
+
+                    <label for="graphicsQuality">
+                        Graphics Quality
+                    </label>
+
+                    <select id="graphicsQuality">
+
+                        <option value="low">
+                            Low
+                        </option>
+
+                        <option value="medium">
+                            Medium
+                        </option>
+
+                        <option value="high" selected>
+                            High
+                        </option>
+
+                        <option value="ultra">
+                            Ultra 16D
+                        </option>
+
+                    </select>
+
+                    <button id="fullscreenBtn">
+                        ⛶ Fullscreen
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- SMART DANCE ENGINE -->
+
+            <div class="movement-controls" hidden style="display: none !important;">
+
+                <div class="movement-heading">
+
+                    <span class="movement-icon">
+                        ♫
+                    </span>
+
+                    <div>
+
+                        <h3>
+                            Smart Dance Engine
+                        </h3>
+
+                        <p>
+                            Movement responds to music
+                            intensity and rhythm.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="movement-options">
+
+                    <div class="dance-control">
+
+                        <label for="danceIntensity">
+                            Dance Intensity
+                        </label>
+
+                        <select id="danceIntensity">
+
+                            <option value="gentle">
+                                🍃 Gentle
+                            </option>
+
+                            <option value="normal" selected>
+                                🎵 Normal
+                            </option>
+
+                            <option value="energetic">
+                                ⚡ Energetic
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <label class="camera-control">
+
+                        <input type="checkbox"
+                            id="cameraMovement"
+                            checked>
+
+                        <span>
+                            🎥 Camera Movement
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- THREE.JS GRAPHICS CANVAS -->
+
+            <div class="canvas-container">
+
+                <canvas id="visualizer"
+                    aria-label="Music reactive 3D graphics">
+                </canvas>
+
+                <!-- DEFAULT PLACEHOLDER -->
+
+                <div class="placeholder"
+                    id="visualizerPlaceholder">
+
+                    <div class="orb"></div>
+
+                    <h3>
+                        Where Music Comes to Life
+                    </h3>
+
+                    <p>
+                        Play a song and watch
+                        the magical world dance!
+                    </p>
+
+                </div>
+
+                <!-- GRAPHICS STATUS -->
+
+                <div class="canvas-status">
+
+                    <span id="fpsCounter">
+                        0 FPS
+                    </span>
+
+                    <span>•</span>
+
+                    <span id="qualityStatus">
+                        HIGH
+                    </span>
+
+                    <span>•</span>
+
+                    <span id="danceStatus">
+                        GENTLE
+                    </span>
+
+                </div>
+
+                <!-- INTERACTIVE LEARNING OVERLAY -->
+
+                <div id="learningOverlay"
+                    class="learning-overlay"
+                    hidden>
+
+                    <div class="learning-overlay-header">
+
+                        <span id="learningOverlayTitle">
+                            Learning Adventure
+                        </span>
+
+                        <button id="closeLearningOverlayBtn"
+                            aria-label="Close learning overlay">
+                            ✕
+                        </button>
+
+                    </div>
+
+                    <div id="learningOverlayContent">
+                    </div>
+
+                </div>
+
+                <!-- FULLSCREEN CINEMA HINTS -->
+
+                <div class="cinema-hints"
+                    id="cinemaHints"
+                    hidden>
+
+                    ESC Exit · SPACE Play/Pause · H Shortcuts
+
+                </div>
+
+                <!-- KEYBOARD SHORTCUTS -->
+
+                <div class="keyboard-shortcuts"
+                    id="keyboardShortcuts"
+                    hidden>
+
+                    <h3>Keyboard Shortcuts</h3>
+
+                    <div class="shortcut-row">
+                        <span>Play / Pause</span>
+                        <kbd>Space</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Fullscreen</span>
+                        <kbd>F</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Exit Fullscreen</span>
+                        <kbd>Esc</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Volume Up</span>
+                        <kbd>↑</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Volume Down</span>
+                        <kbd>↓</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Backward 10s</span>
+                        <kbd>←</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Forward 10s</span>
+                        <kbd>→</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Mute</span>
+                        <kbd>M</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Restart</span>
+                        <kbd>R</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Repeat</span>
+                        <kbd>L</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Change Mode</span>
+                        <kbd>1–5</kbd>
+                    </div>
+
+                    <div class="shortcut-row">
+                        <span>Show / Hide Shortcuts</span>
+                        <kbd>H</kbd>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             END OF PART 1
+             PASTE PART 2 BELOW THIS LINE
+        ====================================== -->
+
+        <!-- =====================================
+             MUSIC PLAYER
+        ====================================== -->
+
+        <section class="panel player">
+
+            <div class="track">
+
+                <div class="track-icon">♫</div>
+
+                <div>
+                    <h3 id="songName">
+                        No Music Selected
+                    </h3>
+
+                    <p id="songStatus">
+                        Choose a favourite song
+                    </p>
+                </div>
+
+                <span id="trackPosition">
+                    0 / 0
+                </span>
+
+            </div>
+
+            <!-- PROGRESS BAR -->
+
+            <div class="progress">
+
+                <span id="currentTime">0:00</span>
+
+                <input type="range"
+                    id="progressBar"
+                    min="0"
+                    max="100"
+                    step="0.1"
+                    value="0"
+                    aria-label="Song progress">
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+            <!-- PLAYER BUTTONS -->
+
+            <div class="player-controls">
+
+                <button id="shuffleBtn"
+                    title="Shuffle"
+                    aria-label="Shuffle"
+                    aria-pressed="false">
+                    ⇄
+                </button>
+
+                <button id="previousSongBtn"
+                    title="Previous Song"
+                    aria-label="Previous song">
+                    ⏮
+                </button>
+
+                <button id="backwardBtn"
+                    title="Backward 10 Seconds"
+                    aria-label="Backward 10 seconds">
+                    ◀◀
+                </button>
+
+                <button id="playPauseBtn"
+                    title="Play or Pause"
+                    aria-label="Play or pause">
+
+                    <span id="playIcon">▶</span>
+
+                </button>
+
+                <button id="forwardBtn"
+                    title="Forward 10 Seconds"
+                    aria-label="Forward 10 seconds">
+                    ▶▶
+                </button>
+
+                <button id="nextSongBtn"
+                    title="Next Song"
+                    aria-label="Next song">
+                    ⏭
+                </button>
+
+                <button id="loopBtn"
+                    title="Repeat"
+                    aria-label="Repeat"
+                    aria-pressed="false">
+                    ↻
+                </button>
+
+                <button id="restartBtn"
+                    title="Restart"
+                    aria-label="Restart song">
+                    ↺
+                </button>
+
+            </div>
+
+            <!-- VOLUME CONTROL -->
+
+            <div class="volume">
+
+                <button id="muteBtn"
+                    aria-label="Mute or unmute">
+
+                    <span id="volumeIcon">🔊</span>
+
+                </button>
+
+                <input type="range"
+                    id="volumeSlider"
+                    min="0"
+                    max="0.5"
+                    step="0.01"
+                    value="0.5"
+                    aria-label="Volume">
+
+                <span id="volumeValue">
+                    50%
+                </span>
+
+            </div>
+
+            <audio id="audioPlayer"
+                preload="metadata">
+            </audio>
+
+        </section>
+
+        <!-- =====================================
+             MUSIC PLAYLIST
+        ====================================== -->
+
+        <section class="panel playlist-section"
+            id="playlist">
+
+            <div class="section-header">
+
+                <div>
+
+                    <h2>🎵 My Playlist</h2>
+
+                    <p>
+                        <span id="playlistCount">0</span>
+                        songs added
+                    </p>
+
+                </div>
+
+                <label for="audioFile"
+                    class="primary-button">
+                    ＋ Add Songs
+                </label>
+
+            </div>
+
+            <!-- PLAYLIST ACTIONS -->
+
+            <div class="playlist-actions">
+
+                <button id="playPlaylistBtn"
+                    class="secondary-button">
+                    ▶ Play All
+                </button>
+
+                <button id="clearPlaylistBtn"
+                    class="secondary-button">
+                    Clear Playlist
+                </button>
+
+                <label for="repeatMode">
+                    Repeat
+                </label>
+
+                <select id="repeatMode">
+
+                    <option value="off">
+                        Off
+                    </option>
+
+                    <option value="one">
+                        Current Song
+                    </option>
+
+                    <option value="all">
+                        Entire Playlist
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- EMPTY PLAYLIST -->
+
+            <div id="playlistEmpty"
+                class="playlist-empty">
+
+                <span>🎶</span>
+
+                <h3>Your playlist is empty</h3>
+
+                <p>
+                    Add your favourite songs to begin.
+                </p>
+
+            </div>
+
+            <!-- PLAYLIST ITEMS -->
+
+            <ul id="playlistItems"
+                class="playlist-items"
+                aria-label="Music playlist">
+            </ul>
+
+        </section>
+
+        <!-- =====================================
+             FIVE MAGICAL WORLDS
+        ====================================== -->
+
+        <section class="modes-section"
+            id="modes">
+
+            <h2>
+                Explore Five Magical Worlds
+            </h2>
+
+            <p>
+                Discover 25 music-powered adventures.
+            </p>
+
+            <!-- CATEGORY SELECTION -->
+
+            <div class="category-grid">
+
+                <!-- IMMERSIVE CATEGORY -->
+
+                <button class="category-card"
+                    data-category="immersive"
+                    aria-pressed="false">
+
+                    <span class="category-icon">
+                        🌌
+                    </span>
+
+                    <h3>Immersive Mode</h3>
+
+                    <small>
+                        Music-powered dimensions
+                    </small>
+
+                </button>
+
+                <!-- KIDS CATEGORY -->
+
+                <button class="category-card active"
+                    data-category="kids"
+                    aria-pressed="true">
+
+                    <span class="category-icon">
+                        🧸
+                    </span>
+
+                    <h3>Kids Mode</h3>
+
+                    <small>
+                        Happy dancing adventures
+                    </small>
+
+                </button>
+
+                <!-- RELAXATION CATEGORY -->
+
+                <button class="category-card"
+                    data-category="relaxing"
+                    aria-pressed="false">
+
+                    <span class="category-icon">
+                        🍃
+                    </span>
+
+                    <h3>Relaxation Mode</h3>
+
+                    <small>
+                        Peaceful musical worlds
+                    </small>
+
+                </button>
+
+                <!-- FANTASY CATEGORY -->
+
+                <button class="category-card"
+                    data-category="fantasy"
+                    aria-pressed="false">
+
+                    <span class="category-icon">
+                        🦄
+                    </span>
+
+                    <h3>Fantasy Mode</h3>
+
+                    <small>
+                        Magical dancing kingdoms
+                    </small>
+
+                </button>
+
+                <!-- LEARNING CATEGORY -->
+
+                <button class="category-card"
+                    data-category="learning"
+                    aria-pressed="false">
+
+                    <span class="category-icon">
+                        🎓
+                    </span>
+
+                    <h3>Learning Mode</h3>
+
+                    <small>
+                        Learn through music
+                    </small>
+
+                </button>
+
+            </div>
+
+            <!-- =====================================
+                 CATEGORY 1 — IMMERSIVE WORLDS
+            ====================================== -->
+
+            <div class="mode-group"
+                data-group="immersive"
+                hidden>
+
+                <h3>
+                    🌌 Immersive Worlds
+                </h3>
+
+                <p>
+                    Explore music-reactive
+                    visual dimensions.
+                </p>
+
+                <div class="mode-grid">
+
+                    <!-- MODE 1 — INFINITY ROOM -->
+
+                    <button class="mode-card infinity"
+                        data-mode="infinity">
+
+                        <div class="mode-art">
+                            🌀
+                        </div>
+
+                        <h3>Infinity Room</h3>
+
+                        <p>
+                            Endless musical tunnels
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 2 — INFERNO -->
+
+                    <button class="mode-card inferno"
+                        data-mode="inferno">
+
+                        <div class="mode-art">
+                            🔥
+                        </div>
+
+                        <h3>Inferno</h3>
+
+                        <p>
+                            Flowing energy and lava
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 3 — HOLOGRAPHIC -->
+
+                    <button class="mode-card holographic"
+                        data-mode="holographic">
+
+                        <div class="mode-art">
+                            💎
+                        </div>
+
+                        <h3>Holographic Dimension</h3>
+
+                        <p>
+                            Shimmering musical crystals
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 4 — COLOUR EXPLOSION -->
+
+                    <button class="mode-card explosion"
+                        data-mode="explosion">
+
+                        <div class="mode-art">
+                            🎨
+                        </div>
+
+                        <h3>Colour Explosion</h3>
+
+                        <p>
+                            Colourful flowing particles
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 5 — PORTAL X -->
+
+                    <button class="mode-card portal"
+                        data-mode="portal">
+
+                        <div class="mode-art">
+                            🌌
+                        </div>
+
+                        <h3>Portal X</h3>
+
+                        <p>
+                            Musical cosmic portals
+                        </p>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================
+                 CATEGORY 2 — KIDS WORLDS
+            ====================================== -->
+
+            <div class="mode-group"
+                data-group="kids">
+
+                <h3>
+                    🧸 Kids Worlds
+                </h3>
+
+                <p>
+                    Happy characters and musical adventures.
+                </p>
+
+                <div class="mode-grid">
+
+                    <!-- MODE 6 — FRUIT DANCE WORLD -->
+
+                    <button class="mode-card fruit active"
+                        data-mode="fruit"
+                        aria-pressed="true">
+
+                        <div class="mode-art">
+                            🍓
+                        </div>
+
+                        <h3>Fruit Dance World</h3>
+
+                        <p>
+                            Fruits dancing with music
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 7 — ANIMAL KINGDOM -->
+
+                    <button class="mode-card animal"
+                        data-mode="animal">
+
+                        <div class="mode-art">
+                            🦁
+                        </div>
+
+                        <h3>Animal Kingdom</h3>
+
+                        <p>
+                            Musical animal friends
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 8 — OCEAN ADVENTURE -->
+
+                    <button class="mode-card ocean"
+                        data-mode="ocean">
+
+                        <div class="mode-art">
+                            🐬
+                        </div>
+
+                        <h3>Ocean Adventure</h3>
+
+                        <p>
+                            Underwater musical adventures
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 9 — TOY TOWN -->
+
+                    <button class="mode-card toys"
+                        data-mode="toys">
+
+                        <div class="mode-art">
+                            🧸
+                        </div>
+
+                        <h3>Toy Town</h3>
+
+                        <p>
+                            Playful dancing toys
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 10 — MAGIC SKY -->
+
+                    <button class="mode-card sky"
+                        data-mode="sky">
+
+                        <div class="mode-art">
+                            🌙
+                        </div>
+
+                        <h3>Magic Sky</h3>
+
+                        <p>
+                            Musical stars and clouds
+                        </p>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================
+                 CATEGORY 3 — RELAXATION WORLDS
+            ====================================== -->
+
+            <div class="mode-group"
+                data-group="relaxing"
+                hidden>
+
+                <h3>
+                    🍃 Relaxation Worlds
+                </h3>
+
+                <p>
+                    Gentle movement and peaceful scenery.
+                </p>
+
+                <div class="mode-grid">
+
+                    <!-- MODE 11 — RAINY NIGHT -->
+
+                    <button class="mode-card rain"
+                        data-mode="rain">
+
+                        <div class="mode-art">
+                            🌧️
+                        </div>
+
+                        <h3>Rainy Night</h3>
+
+                        <p>
+                            Peaceful falling rain
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 12 — WATERFALL -->
+
+                    <button class="mode-card waterfall"
+                        data-mode="waterfall">
+
+                        <div class="mode-art">
+                            🏞️
+                        </div>
+
+                        <h3>Peaceful Waterfall</h3>
+
+                        <p>
+                            Flowing musical water
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 13 — NORTHERN LIGHTS -->
+
+                    <button class="mode-card aurora"
+                        data-mode="aurora">
+
+                        <div class="mode-art">
+                            🌌
+                        </div>
+
+                        <h3>Northern Lights</h3>
+
+                        <p>
+                            Gentle colourful skies
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 14 — ZEN GARDEN -->
+
+                    <button class="mode-card zen"
+                        data-mode="zen">
+
+                        <div class="mode-art">
+                            🌸
+                        </div>
+
+                        <h3>Zen Garden</h3>
+
+                        <p>
+                            Peaceful nature and flowers
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 15 — OCEAN SUNSET -->
+
+                    <button class="mode-card sunset"
+                        data-mode="sunset">
+
+                        <div class="mode-art">
+                            🌅
+                        </div>
+
+                        <h3>Ocean Sunset</h3>
+
+                        <p>
+                            Relaxing musical waves
+                        </p>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================
+                 CATEGORY 4 — FANTASY WORLDS
+            ====================================== -->
+
+            <div class="mode-group"
+                data-group="fantasy"
+                hidden>
+
+                <h3>
+                    🦄 Fantasy Worlds
+                </h3>
+
+                <p>
+                    Magical kingdoms filled with imagination.
+                </p>
+
+                <div class="mode-grid">
+
+                    <!-- MODE 16 — CANDY KINGDOM -->
+
+                    <button class="mode-card candy"
+                        data-mode="candy">
+
+                        <div class="mode-art">
+                            🍭
+                        </div>
+
+                        <h3>Candy Kingdom</h3>
+
+                        <p>
+                            Colourful musical sweets
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 17 — UNICORN WORLD -->
+
+                    <button class="mode-card unicorn"
+                        data-mode="unicorn">
+
+                        <div class="mode-art">
+                            🦄
+                        </div>
+
+                        <h3>Unicorn World</h3>
+
+                        <p>
+                            Magical unicorn adventures
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 18 — FAIRY CASTLE -->
+
+                    <button class="mode-card fairy"
+                        data-mode="fairy">
+
+                        <div class="mode-art">
+                            🧚
+                        </div>
+
+                        <h3>Fairy Castle</h3>
+
+                        <p>
+                            Enchanted musical castles
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 19 — CHOCOLATE LAND -->
+
+                    <button class="mode-card chocolate"
+                        data-mode="chocolate">
+
+                        <div class="mode-art">
+                            🍫
+                        </div>
+
+                        <h3>Chocolate Land</h3>
+
+                        <p>
+                            Sweet fantasy adventures
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 20 — RAINBOW WONDERLAND -->
+
+                    <button class="mode-card rainbow"
+                        data-mode="rainbow">
+
+                        <div class="mode-art">
+                            🌈
+                        </div>
+
+                        <h3>Rainbow Wonderland</h3>
+
+                        <p>
+                            Colourful magical journeys
+                        </p>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================
+                 CATEGORY 5 — LEARNING WORLDS
+            ====================================== -->
+
+            <div class="mode-group"
+                data-group="learning"
+                hidden>
+
+                <h3>
+                    🎓 Learning Worlds
+                </h3>
+
+                <p>
+                    Discover letters, numbers, colours,
+                    shapes and planets.
+                </p>
+
+                <div class="mode-grid">
+
+                    <!-- MODE 21 — DANCING ALPHABETS -->
+
+                    <button class="mode-card alphabet"
+                        data-mode="alphabet">
+
+                        <div class="mode-art">
+                            🔤
+                        </div>
+
+                        <h3>Dancing Alphabets</h3>
+
+                        <p>
+                            Learn letters through play
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 22 — NUMBER WORLD -->
+
+                    <button class="mode-card numbers"
+                        data-mode="numbers">
+
+                        <div class="mode-art">
+                            🔢
+                        </div>
+
+                        <h3>Number World</h3>
+
+                        <p>
+                            Discover counting and numbers
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 23 — COLOUR KINGDOM -->
+
+                    <button class="mode-card colours"
+                        data-mode="colours">
+
+                        <div class="mode-art">
+                            🎨
+                        </div>
+
+                        <h3>Colour Kingdom</h3>
+
+                        <p>
+                            Explore beautiful colours
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 24 — SHAPE WORLD -->
+
+                    <button class="mode-card shapes"
+                        data-mode="shapes">
+
+                        <div class="mode-art">
+                            🔷
+                        </div>
+
+                        <h3>Shape World</h3>
+
+                        <p>
+                            Discover different shapes
+                        </p>
+
+                    </button>
+
+                    <!-- MODE 25 — SOLAR SYSTEM -->
+
+                    <button class="mode-card solar"
+                        data-mode="solar">
+
+                        <div class="mode-art">
+                            🪐
+                        </div>
+
+                        <h3>Solar System</h3>
+
+                        <p>
+                            Explore the eight planets
+                        </p>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             INTERACTIVE LEARNING SECTION
+        ====================================== -->
+
+        <section class="panel learning-section"
+            id="learning">
+
+            <div class="section-header">
+
+                <div>
+
+                    <span class="section-badge">
+                        INTERACTIVE LEARNING
+                    </span>
+
+                    <h2>
+                        Learn Through Play
+                    </h2>
+
+                    <p>
+                        Little discoveries.
+                        Big imagination.
+                    </p>
+
+                </div>
+
+                
+
+            </div>
+
+            <!-- LEARNING CATEGORIES -->
+
+            <div class="learning-tabs">
+
+                <button class="learning-tab active"
+                    data-lesson="alphabet"
+                    aria-pressed="true">
+                    🔤 Alphabets
+                </button>
+
+                <button class="learning-tab"
+                    data-lesson="numbers">
+                    🔢 Numbers
+                </button>
+
+                <button class="learning-tab"
+                    data-lesson="colours">
+                    🎨 Colours
+                </button>
+
+                <button class="learning-tab"
+                    data-lesson="shapes">
+                    🔷 Shapes
+                </button>
+
+                <button class="learning-tab"
+                    data-lesson="solar">
+                    🪐 Planets
+                </button>
+
+            </div>
+
+            <!-- LEARNING ACTIVITIES -->
+
+            <div class="learning-activity-tabs">
+
+                <button class="activity-tab active"
+                    data-activity="learn"
+                    aria-pressed="true">
+                    📖 Learn
+                </button>
+
+                <button class="activity-tab"
+                    data-activity="practice">
+                    ✏️ Practice
+                </button>
+
+                <button class="activity-tab"
+                    data-activity="quiz">
+                    🏆 Quiz
+                </button>
+
+            </div>
+
+            <!-- LEARNING DISPLAY -->
+
+            <div id="learningDisplay"
+                class="learning-display">
+
+                <h3 id="lessonTitle">
+                    Learn Alphabets
+                </h3>
+
+                <div class="learning-stage">
+
+                    <!-- PREVIOUS LESSON -->
+
+                    <button id="previousLessonBtn"
+                        class="lesson-arrow"
+                        aria-label="Previous lesson">
+                        ❮
+                    </button>
+
+                    <!-- LESSON CONTENT -->
+
+                    <div class="lesson-content">
+
+                        <div id="lessonSymbol"
+                            class="lesson-symbol">
+                            Aa
+                        </div>
+
+                        <div id="lessonIllustration">
+                            🍎
+                        </div>
+
+                        <h3 id="lessonName">
+                            Apple
+                        </h3>
+
+                        <p id="lessonDescription">
+                            A is for Apple.
+                        </p>
+
+                        
+
+                    </div>
+
+                    <!-- NEXT LESSON -->
+
+                    <button id="nextLessonBtn"
+                        class="lesson-arrow"
+                        aria-label="Next lesson">
+                        ❯
+                    </button>
+
+                </div>
+
+                <!-- LESSON PROGRESS -->
+
+                <div class="lesson-progress">
+
+                    <span id="lessonPosition">
+                        1 / 26
+                    </span>
+
+                    <progress id="lessonProgress"
+                        value="1"
+                        max="26">
+                    </progress>
+
+                </div>
+
+            </div>
+
+            <!-- INTERACTIVE QUIZ PANEL -->
+
+            <div id="quizPanel"
+                class="quiz-panel"
+                hidden>
+
+                <h3 id="quizTitle">
+                    Let's Practice!
+                </h3>
+
+                <p id="quizQuestion">
+                    Choose the correct answer.
+                </p>
+
+                <div id="quizIllustration">
+                </div>
+
+                <div id="quizOptions"
+                    class="quiz-options">
+                </div>
+
+                <p id="quizFeedback"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+                <button id="nextQuestionBtn"
+                    class="primary-button"
+                    disabled>
+                    Next Question
+                </button>
+
+            </div>
+
+            <!-- EXPLORE 3D LEARNING WORLD -->
+
+            <div class="learning-actions">
+
+                <button id="openLearningWorldBtn"
+                    class="secondary-button">
+                    ✨ Explore 3D Learning World
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             END OF PART 2
+             PASTE PART 3 BELOW THIS LINE
+        ====================================== -->
+
+        <!-- =====================================
+             COMPACT ABOUT SECTION
+        ====================================== -->
+
+        <section class="about-section compact-about"
+            id="about">
+
+            <span class="section-badge">
+                BEATGLOW 6.0
+            </span>
+
+            <h2>Made for Little Minds</h2>
+
+            <p>
+                BeatGlow is an interactive music visualization
+                platform combining music, imagination and playful
+                learning through 25 magical graphics experiences.
+            </p>
+
+            <!-- TECHNOLOGIES -->
+
+            <div class="tech-tags">
+
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Three.js</span>
+                <span>WebGL</span>
+                <span>Web Audio API</span>
+
+            </div>
+
+            <!-- COMPACT ICS BRANDING -->
+
+            <div class="ics-brand-strip about-brand-strip">
+
+                <div class="brand-credit">
+
+                    <span class="brand-credit-label">
+                        Designed and Developed by
+                    </span>
+
+                    <strong class="brand-developer-name">
+                        Rishikesh I
+                    </strong>
+
+                </div>
+
+                <div class="brand-divider"
+                    aria-hidden="true">
+                </div>
+
+                <div class="ics-brand-identity">
+
+                    <span class="ics-product-badge">
+                        AN ICS PRODUCT
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- COLLAPSIBLE PARENT SAFETY NOTICE -->
+
+            <details class="compact-parent-notice">
+
+                <summary>
+                    🛡 A Little Note for Parents
+                </summary>
+
+                <p>
+                    Use BeatGlow with adult supervision,
+                    comfortable audio volume and age-appropriate
+                    screen-time limits. Screen-free meals
+                    and regular breaks are encouraged.
+                </p>
+
+                <p>
+                    Immersive graphics and energetic animations
+                    may not suit every child. Use Gentle Motion
+                    when appropriate. Avoid intense animations
+                    if sensitive to flashing lights or rapid movement.
+                </p>
+
+                <p>
+                    Ultra 16D is a creative graphics preset,
+                    not a technical display standard.
+                    Graphics performance depends on the device.
+                </p>
+
+            </details>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         PARENT CONTROL SETTINGS
+    ====================================== -->
+
+    <dialog id="parentSettings"
+        class="parent-settings"
+        aria-labelledby="parentSettingsTitle">
+
+        <div class="parent-settings-header">
+
+            <div>
+
+                <span>🛡</span>
+
+                <h2 id="parentSettingsTitle">
+                    Parent Control Settings
+                </h2>
+
+                <p>
+                    Manage your child's viewing experience.
+                </p>
+
+            </div>
+
+            <button type="button"
+                id="closeParentSettingsBtn"
+                aria-label="Close parent settings">
+
+                ✕
+
+            </button>
+
+        </div>
+
+        <form id="parentSettingsForm">
+
+            <!-- SCREEN TIME -->
+
+            <section class="setting-card">
+
+                <h3>⏳ Screen-Time Limit</h3>
+
+                <p>
+                    Choose the maximum session duration.
+                </p>
+
+                <div class="time-options">
+
+                    <label>
+
+                        <input type="radio"
+                            name="screenTime"
+                            value="5">
+
+                        <span>5 min</span>
+
+                    </label>
+
+                    <label>
+
+                        <input type="radio"
+                            name="screenTime"
+                            value="10"
+                            checked>
+
+                        <span>10 min</span>
+
+                    </label>
+
+                    <label>
+
+                        <input type="radio"
+                            name="screenTime"
+                            value="15">
+
+                        <span>15 min</span>
+
+                    </label>
+
+                    <label>
+
+                        <input type="radio"
+                            name="screenTime"
+                            value="20">
+
+                        <span>20 min</span>
+
+                    </label>
+
+                </div>
+
+                <label class="setting-toggle">
+
+                    <span>Enable Session Timer</span>
+
+                    <input type="checkbox"
+                        id="screenTimeEnabled"
+                        checked>
+
+                </label>
+
+            </section>
+
+            <!-- MAXIMUM VOLUME -->
+
+            <section class="setting-card">
+
+                <h3>🔊 Maximum Volume</h3>
+
+                <p>
+                    Limit website audio output.
+                </p>
+
+                <div class="setting-range">
+
+                    <input type="range"
+                        id="maxVolume"
+                        min="0"
+                        max="100"
+                        step="5"
+                        value="50"
+                        aria-label="Maximum volume">
+
+                    <span id="maxVolumeValue">
+                        50%
+                    </span>
+
+                </div>
+
+                <small>
+                    Device volume also affects actual loudness.
+                </small>
+
+            </section>
+
+            <!-- ALLOWED MAGICAL WORLDS -->
+
+            <section class="setting-card">
+
+                <h3>🌍 Allowed Magical Worlds</h3>
+
+                <p>
+                    Choose which worlds can be accessed.
+                </p>
+
+                <!-- IMMERSIVE MODE -->
+
+                <label class="setting-toggle">
+
+                    <span>🌌 Immersive Mode</span>
+
+                    <input type="checkbox"
+                        id="allowImmersive"
+                        data-allowed-category="immersive"
+                        checked>
+
+                </label>
+
+                <!-- KIDS MODE -->
+
+                <label class="setting-toggle">
+
+                    <span>🧸 Kids Mode</span>
+
+                    <input type="checkbox"
+                        id="allowKids"
+                        data-allowed-category="kids"
+                        checked>
+
+                </label>
+
+                <!-- RELAXATION MODE -->
+
+                <label class="setting-toggle">
+
+                    <span>🍃 Relaxation Mode</span>
+
+                    <input type="checkbox"
+                        id="allowRelaxing"
+                        data-allowed-category="relaxing"
+                        checked>
+
+                </label>
+
+                <!-- FANTASY MODE -->
+
+                <label class="setting-toggle">
+
+                    <span>🦄 Fantasy Mode</span>
+
+                    <input type="checkbox"
+                        id="allowFantasy"
+                        data-allowed-category="fantasy"
+                        checked>
+
+                </label>
+
+                <!-- LEARNING MODE -->
+
+                <label class="setting-toggle">
+
+                    <span>🎓 Learning Mode</span>
+
+                    <input type="checkbox"
+                        id="allowLearning"
+                        data-allowed-category="learning"
+                        checked>
+
+                </label>
+
+            </section>
+
+            <!-- VISUAL PREFERENCES -->
+
+            <section class="setting-card">
+
+                <h3>✨ Visual Preferences</h3>
+
+                <!-- GENTLE MOTION -->
+
+                <label class="setting-toggle">
+
+                    <span>Gentle Motion</span>
+
+                    <input type="checkbox"
+                        id="gentleMotionEnabled"
+                        checked>
+
+                </label>
+
+                <small>
+                    Limits animation intensity and
+                    disables additional camera movement.
+                </small>
+
+                <!-- REDUCED BRIGHTNESS -->
+
+                <label class="setting-toggle">
+
+                    <span>Reduced Brightness</span>
+
+                    <input type="checkbox"
+                        id="reducedBrightnessEnabled"
+                        checked>
+
+                </label>
+
+                <!-- EDUCATIONAL VOICE -->
+
+                <label class="setting-toggle">
+
+                    <span>Educational Voice</span>
+
+                    <input type="checkbox"
+                        id="educationalVoiceEnabled"
+                        checked>
+
+                </label>
+
+            </section>
+
+            <!-- PARENT PIN -->
+
+            <section class="setting-card">
+
+                <h3>🔒 Parent PIN</h3>
+
+                <p>
+                    Set an optional four-digit PIN.
+                </p>
+
+                <label for="parentPin">
+                    Four-digit PIN
+                </label>
+
+                <input type="password"
+                    id="parentPin"
+                    inputmode="numeric"
+                    maxlength="4"
+                    pattern="[0-9]{4}"
+                    placeholder="Enter 4 digits"
+                    autocomplete="new-password">
+
+                <small>
+                    Leave blank to keep your existing PIN.
+                    Local website settings are not a secure
+                    device-level parental lock.
+                </small>
+
+            </section>
+
+            <!-- SETTINGS ACTION BUTTONS -->
+
+            <div class="parent-settings-actions">
+
+                <button type="button"
+                    id="resetParentSettingsBtn"
+                    class="secondary-button">
+
+                    Reset Settings
+
+                </button>
+
+                <button type="submit"
+                    id="saveParentSettingsBtn"
+                    class="primary-button">
+
+                    Save Settings
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </dialog>
+
+    <!-- =====================================
+         PARENT PIN VERIFICATION
+    ====================================== -->
+
+    <dialog id="parentPinDialog"
+        class="pin-dialog"
+        aria-labelledby="pinDialogTitle">
+
+        <h2 id="pinDialogTitle">
+            🔒 Parent Access
+        </h2>
+
+        <p>
+            Enter your parent PIN to continue.
+        </p>
+
+        <form id="parentPinForm">
+
+            <input type="password"
+                id="verifyParentPin"
+                inputmode="numeric"
+                maxlength="4"
+                pattern="[0-9]{4}"
+                placeholder="Enter PIN"
+                aria-label="Parent PIN"
+                required>
+
+            <p id="parentPinError"
+                role="status">
+            </p>
+
+            <div class="dialog-actions">
+
+                <button type="button"
+                    id="cancelParentPinBtn"
+                    class="secondary-button">
+
+                    Cancel
+
+                </button>
+
+                <button type="submit"
+                    class="primary-button">
+
+                    Unlock
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </dialog>
+
+    <!-- =====================================
+         SESSION END DIALOG
+    ====================================== -->
+
+    <dialog id="sessionEndDialog"
+        class="session-end-dialog"
+        aria-labelledby="sessionEndTitle">
+
+        <div class="session-end-content">
+
+            <span class="session-end-icon">
+                🌈
+            </span>
+
+            <h2 id="sessionEndTitle">
+                Time for a Little Break!
+            </h2>
+
+            <p>
+                Let's rest our eyes and enjoy
+                some screen-free activities.
+            </p>
+
+            <button type="button"
+                id="endSessionBtn"
+                class="primary-button">
+
+                Finish Session
+
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <!-- =====================================
+         NEON ICS BRANDING FOOTER
+    ====================================== -->
+
+    <footer class="neon-brand-footer">
+
+        <div class="footer-neon-frame">
+
+            <!-- MAGICAL FOOTER DECORATIONS -->
+
+            <div class="footer-decorations"
+                aria-hidden="true">
+
+                <span class="footer-star footer-star-one">
+                    ★
+                </span>
+
+                <span class="footer-star footer-star-two">
+                    ✦
+                </span>
+
+                <span class="footer-star footer-star-three">
+                    ★
+                </span>
+
+                <span class="footer-star footer-star-four">
+                    ✧
+                </span>
+
+                <span class="footer-note footer-note-one">
+                    ♫
+                </span>
+
+                <span class="footer-note footer-note-two">
+                    ♪
+                </span>
+
+                <span class="footer-cloud footer-cloud-one">
+                    ☁
+                </span>
+
+                <span class="footer-cloud footer-cloud-two">
+                    ☁
+                </span>
+
+            </div>
+
+            <!-- GOLDEN BEATGLOW TITLE -->
+
+            <div class="footer-title-row">
+
+                <!-- LEFT RAINBOW WAVEFORM -->
+
+                <div class="brand-waveform footer-waveform waveform-left"
+                    aria-hidden="true">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+                <!-- FOOTER TITLE -->
+
+                <div class="footer-title-wrapper">
+
+                    <span class="footer-shooting-star"
+                        aria-hidden="true">
+
+                        ★
+
+                    </span>
+
+                    <h2 class="footer-brand-title">
+
+                        BeatGlow <span>6.0</span>
+
+                    </h2>
+
+                </div>
+
+                <!-- RIGHT RAINBOW WAVEFORM -->
+
+                <div class="brand-waveform footer-waveform waveform-right"
+                    aria-hidden="true">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+            </div>
+
+            <!-- FOOTER TAGLINES -->
+
+            <p class="footer-main-tagline">
+                Little Minds. Magical Worlds.
+            </p>
+
+            <p class="footer-secondary-tagline">
+                Play. Imagine. Learn. Smile.
+            </p>
+
+            <!-- GOLDEN SEPARATOR -->
+
+            <div class="footer-golden-line"
+                aria-hidden="true">
+
+                <span>✦</span>
+
+            </div>
+
+            <!-- DECORATIVE NEON WAVES -->
+
+            <div class="footer-neon-waves"
+                aria-hidden="true">
+
+                <span class="neon-wave wave-one"></span>
+
+                <span class="neon-wave wave-two"></span>
+
+                <span class="neon-wave wave-three"></span>
+
+            </div>
+
+            <!-- COPYRIGHT -->
+
+            <div class="footer-copyright">
+
+                <p>
+                    © 2026 BeatGlow. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- =====================================
+         TOAST NOTIFICATION
+    ====================================== -->
+
+    <div id="toast"
+        class="toast"
+        role="status"
+        aria-live="polite">
+    </div>
+
+    <!-- =====================================
+         MAIN JAVASCRIPT APPLICATION
+    ====================================== -->
+
+    <script type="module"
+        src="js/main.js">
+    </script>
+
+</body>
+
+</html>
